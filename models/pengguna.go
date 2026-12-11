@@ -14,6 +14,7 @@ type Pengguna struct {
 }
 
 type RequestDaftar struct {
+	Nama      string `json:"nama"`
 	Email     string `json:"email"`
 	KataSandi string `json:"-"`
 	NoHP      string `json:"no_hp"`
